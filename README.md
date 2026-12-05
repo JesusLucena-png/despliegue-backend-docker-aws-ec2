@@ -4,15 +4,11 @@
 
   Dato                     Información
   ------------------------ ---------------------------------------
-  Nombre del proyecto      `[Nombre del proyecto]`
-  Repositorio de GitHub    `[URL del repositorio público]`
-  Tecnología del backend   `[Java Spring Boot / Node.js / otra]`
-  Instancia EC2            `backend-[tu-nombre]`
-  Tipo de instancia        `[t3.micro / t3.small]`
-  Región de AWS            `[Región utilizada]`
-  Dirección IPv4 pública   `[IP pública actual]`
-  Puerto de la API         `[Puerto]`
-  Ruta de prueba           `[Ruta, por ejemplo /api/health]`
+  Nombre del proyecto      `[RIWI-AWS-EC2-DOCKER-APP-COPY]`
+  Repositorio de GitHub    `[https://github.com/JesusLucena-png/RIWI-AWS-EC2-DOCKER-APP-COPY.git]`
+  Tecnología del backend   `[Java Spring Boot]`
+  Instancia EC2            `backend-lucena`
+  Tipo de instancia        `[t3.small]`
 
 ## 2. Despliegue de la instancia EC2
 
